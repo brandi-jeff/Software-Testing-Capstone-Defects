@@ -536,7 +536,6 @@ footer {
   }
   .hero-buttons { justify-content: center; }
   .hero-image { display: none; }
-  /* BUG-R01: .features intentionally NOT set to 1-column on mobile — overflows on small screens */
   .items-grid { grid-template-columns: 1fr; }
   .about-block,
   .about-block.reverse { grid-template-columns: 1fr; }
